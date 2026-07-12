@@ -1,0 +1,10 @@
+dataaccesslayer\AuthorsDaoImpl.class
+viewlayer\AuthorsSummaryView2.class
+dataaccesslayer\AuthorsDao.class
+dataaccesslayer\DataSource.class
+transferobjects\AuthorDTO.class
+businesslayer\ValidationException.class
+businesslayer\AuthorsBusinessLogic.class
+viewlayer\resources\JakartaEE11Resource.class
+transferobjects\CredentialsDTO.class
+viewlayer\JakartaRestConfiguration.class
